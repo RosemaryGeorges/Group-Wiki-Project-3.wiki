@@ -32,29 +32,32 @@ This result is called the Euclidean Algorithm.
 
 Iterating the division algorithm gives us the following result (Note: we cease iterating the function when ${\bf{r}}_n$ =0): 
 
-b = a ${\bf{q}}_1$ + ${\bf{r}}_1$ , 0 < ${\bf{r}}_1$ < a 
+b = a $q_1$ + $r_1$ , 0 < $r_1$ < a 
 
-a = ${\bf{r}}_1$ ${\bf{q}}_2$ + ${\bf{r}}_2$, 0 < ${\bf{r}}_2$ < ${\bf{r}}_1$ 
+a = $r_1$ $q_2$ + $r_2$, 0 < $r_2$ < $r_1$ 
 
-${\bf{r}}_1$ = ${\bf{r}}_2$ ${\bf{q}}_3$ + ${\bf{r}}_3$ , 0 < ${\bf{r}}_3$ < ${\bf{r}}_2$
-
-.
+$r_1$ = $r_2$ $q_3$ + $r_3$ , 0 < $r_3$ < $r_2$
 
 .
 
 .
 
-${\bf{r}}_n-3$ = ${\bf{r}}_n-2$ ${\bf{q}}_n-1$ + ${\bf{r}}_n-1$ , 0 < ${\bf{r}}_n-1$ < ${\bf{r}}_n-2$
+.
 
-${\bf{r}}_n-2$ =  ${\bf{q}}_n$ ${\bf{r}}_n-1$ + 0
+$r_{n-3}$ = $r_{n-2}$ $q_{n-1}$ + $r_{n-1}$ , 0 < $r_{n-1}$ < $r_{n-2}$
 
-Now, this tells us the ${\bf{r}}_n-1$ is the greatest common divisor of b. In shorthand, this can be expressed such that d = ax +by where d is the greatest common divisor of a and b.  
+$r_{n-2}$ =  $q_n$ $r_{n-1}$ + 0
 
-While this seems very complicated when looking at the abstract version, the concrete version is much more simple.  
+Now, this tells us the $r_{n-1}$ is the greatest common divisor of b. In shorthand, this can be expressed such that d = ax +by where d is the greatest common divisor of a and b.  
+
+While this seems very complicated when looking at the abstract version, working through a concrete version is much simpler!  
 ![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
 
 
 Sources:
+
 Euclid’s Division Algorithm - Real Numbers | Class 10 Maths. (2020, November 24). GeeksforGeeks. https://www.geeksforgeeks.org/euclids-division-algorithm-real-numbers-class-10-maths/
+
 Mays, M. E. (1985, June). ITERATING THE DIVISION ALGORITHM [Review of ITERATING THE DIVISION ALGORITHM]. https://www.researchgate.net/profile/M-Mays/publication/267836205_ITERATING_THE_DIVISION_ALGORITHM/links/549171e80cf222ada8591139/ITERATING-THE-DIVISION-ALGORITHM.pdf
+
 Rediske de Almeida, M. V., Ribeiro, M., & Fiorentini, D. (2021). Mathematical Specialized Knowledge of a Mathematics Teacher Educator for Teaching Divisibility. PNA, 15(3), 187–210. https://doi-org.ezproxy.shsu.edu/10.30827/pna.v15i3.15778
