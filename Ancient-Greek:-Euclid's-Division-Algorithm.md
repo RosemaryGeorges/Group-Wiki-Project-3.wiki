@@ -1,0 +1,1 @@
+Euclid's division algorithm is very similar to that of modern day long division.  
