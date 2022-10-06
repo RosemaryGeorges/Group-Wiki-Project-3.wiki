@@ -1,6 +1,6 @@
 # Euclid's division algorithm
 
-Euclid's Division Algorithm is very similar to that of modern day long division.  It is a theorem that states for any two positive integers a and b there exist unique integers q and r such that b=aq+r with 0≤r<b 
+On this page we will discuss Euclid's Division Algorithm that would have been used in Ancient Greece.  The Division Algorithm is very similar to that of modern-day long division.  It is a theorem that states for any two positive integers a and b there exist unique integers q and r such that b=aq+r with 0≤r<b 
 
 First, we will quickly prove this theorem to be true.
 
@@ -24,6 +24,10 @@ Note that, since 0 ≤ r < k and 0 ≤ r' < k, we have that |r − r'| < a.
 We thus have that a > |r − r'| = |q' − q|a ≥ a,
 
 and this would lead us to an absurd conclusion a > a which proves the uniqueness of q and r. 
+
+![image](https://user-images.githubusercontent.com/114499584/194379771-3d929d8a-13a6-45c8-a095-cd3bacb0b479.png)
+
+Note: HCF stands for Highest Common Factor
 
 # Euclidean Algorithm
 Applying the Euclid's division algorithm iteratively leads to an interesting result: the greatest common divisor (GCD) of a and b.
@@ -51,8 +55,8 @@ $r_{n-2}$ =  $q_n$ $r_{n-1}$ + 0
 Now, this tells us the $r_{n-1}$ is the greatest common divisor of b. In shorthand, this can be expressed such that d = ax +by where d is the greatest common divisor of a and b.  For the sake of brevity, I won't prove this, but hopefully you can see why this is true.  
 
 While this seems very complicated when looking at the abstract version, working through a concrete version is much simpler!  
-![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
 
+![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
 
 Sources:
 
