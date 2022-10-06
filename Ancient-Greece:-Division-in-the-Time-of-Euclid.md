@@ -48,7 +48,7 @@ $r_{n-3}$ = $r_{n-2}$ $q_{n-1}$ + $r_{n-1}$ , 0 < $r_{n-1}$ < $r_{n-2}$
 
 $r_{n-2}$ =  $q_n$ $r_{n-1}$ + 0
 
-Now, this tells us the $r_{n-1}$ is the greatest common divisor of b. In shorthand, this can be expressed such that d = ax +by where d is the greatest common divisor of a and b.  
+Now, this tells us the $r_{n-1}$ is the greatest common divisor of b. In shorthand, this can be expressed such that d = ax +by where d is the greatest common divisor of a and b.  For the sake of brevity, I won't prove this, but I 
 
 While this seems very complicated when looking at the abstract version, working through a concrete version is much simpler!  
 ![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
