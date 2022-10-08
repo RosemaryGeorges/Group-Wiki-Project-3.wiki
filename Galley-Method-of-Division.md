@@ -1,1 +1,3 @@
-....
+# **The History**
+* Early algorithms for division up until the 16th century was done by using the Galley method, also known as the scratch method. The reason for this method being called “Galley” is because Galley is a type of boat, and when you solve using this method the pattern creates a boat. The term scratch had to do with the fact that when solving a division problem, you are crossing out the values to be replaced with new ones in the process.  
+* Where this method came from can date all the way back to famous Arab mathematician Al-Khwarizmi around 825 A.D. Math researchers found in one of Al-Khwarizmi's book where he used this method in his writings. Around the 4th century India  
