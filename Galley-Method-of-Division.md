@@ -3,8 +3,9 @@
 
 ![Galley division ship image](https://user-images.githubusercontent.com/114437485/194682101-5d34f5ef-7398-40a4-a1bf-b3f7c03eae0d.jpeg)
 
-* Where this method came from can date all the way back to famous Arab mathematician Al-Khwarizmi. Around 825 A.D. math researchers found in one of Al-Khwarizmi's book where he used an early version of this method in his writings. Other research shows that the method is believed to come from the early Hindu or Chinese. The Hindus and Chinese both had similarities 
+* Where this method came from can date all the way back to famous Arab mathematician Al-Khwarizmi. Around 825 A.D. math researchers found in one of Al-Khwarizmi's books where he used an early version of this method in his writings. Other research shows that the method is believed to come from the early Hindu or Chinese origins. The reason math researches do not know exactly where the Galley method came from is because the Hindus method of division was identical to the Chinese method of division which was unknowingly similarly to what Al-Khwarizmi discovered. Aroud  
 
+ 
 ***
 ## **How the Method Works**
 The method is to remove multiples of the divisor from the dividend, counting the amount removed as we go, until there is no longer enough left over to fit a full multiple.
