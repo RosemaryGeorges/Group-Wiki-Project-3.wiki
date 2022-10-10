@@ -3,7 +3,8 @@
 
 ![Galley division ship image](https://user-images.githubusercontent.com/114437485/194682101-5d34f5ef-7398-40a4-a1bf-b3f7c03eae0d.jpeg)
 
-* Where this method came from can date all the way back to famous Arab mathematician Al-Khwarizmi. Around 825 A.D. math researchers found in one of Al-Khwarizmi's books where he used an early version of this method in his writings. Other research shows that the method is believed to come from the early Hindu or Chinese origins. The reason math researches do not know exactly where the Galley method came from is because the Hindus method of division was identical to the Chinese method of division which was unknowingly similarly to what Al-Khwarizmi discovered. Aroud  
+## The origin 
+Research shows that the method is believed to come from the early Hindu or Chinese origins. The reason math researches do not know exactly where the Galley method came from is because the Hindus method of division was identical to the Chinese method of division both unknowing aware that the method of division  is  . Around the 4th century is the predicted time where the method was found in India, and the earliest it was found in China was in the 3rd century. This method was used in both region and a  
 
  
 ***
