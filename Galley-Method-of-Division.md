@@ -12,7 +12,14 @@ The purpose of the Galley method is to remove multiples of the divisor from the 
 
 ![  Treviso  arithmetic  (1478) ](https://i.stack.imgur.com/2IqH4.png) ![](https://i.stack.imgur.com/EIVd5.png)
 
-The Hindu method of division was similar to galley method except the math was done on sand, and the numbers were erased not scratched off.  
+The answer is 109 with a remainder of 538.
+
+The Hindu method of division was similar to galley method except the math was done on sand, and the numbers were erased not scratched off. 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Galley_Method_erase_animated.gif/120px-Galley_Method_erase_animated.gif)  
+The Chinese method was more complex as they were using rods 
+
+***
+# **How it relates to long division now**
 
 
 
