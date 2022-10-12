@@ -5,4 +5,5 @@ Now that you have learned a bit about some of the algorithms of long division, I
 
 ## Citations
 Earliest uses of symbols of operation. Maths History. (n.d.). Retrieved October 12, 2022, from https://mathshistory.st-andrews.ac.uk/Miller/mathsym/operation/ 
+
 10 big reasons why division is important in your life. (n.d.). Retrieved October 12, 2022, from https://www.mathworksheetscenter.com/mathtips/division.html 
