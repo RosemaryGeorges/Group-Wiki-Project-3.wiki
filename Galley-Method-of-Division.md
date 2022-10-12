@@ -14,7 +14,7 @@ The purpose of the Galley method is to remove multiples of the divisor from the 
 
 The answer is 109 with a remainder of 538.
 
-Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_. 9414÷37 
+Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_ page 311. 9414÷37 
 
 ![Screen Shot 2022-10-12 at 12 01 39 PM](https://user-images.githubusercontent.com/114437485/195404249-6431e46d-f5a8-4ca7-ba00-e34131fb0cfc.png) 
 
