@@ -1,3 +1,0 @@
-![image](https://user-images.githubusercontent.com/114473130/195225782-ccae8e71-ca6e-4d7f-9168-4847f3719ded.png)
-Does the previous image look familiar? You possibly used this division method back in elementary school in the simpler days of mathematics.
-Let's take a closer look into 450-1600 A.D. with as many fascinating things happening, and algorithms for long division being one of them. You will now look at a few different algorithms for long division. Enjoy!
