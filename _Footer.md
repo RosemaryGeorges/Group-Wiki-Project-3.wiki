@@ -1,1 +1,1 @@
-Earliest uses of symbols of operation. Maths History. (n.d.). Retrieved October 12, 2022, from https://mathshistory.st-andrews.ac.uk/Miller/mathsym/operation/ 
+YouTube. (2020). Long Division. Dmsb. Grade 4. YouTube. Retrieved October 12, 2022, from https://www.youtube.com/watch?v=2-sP854NMLw. 
