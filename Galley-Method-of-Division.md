@@ -8,7 +8,9 @@ Research shows that the method is believed to come from the early Hindu or Chine
 
 ***
 ## **How the Method Works**
-The purpose of the Galley method is to remove multiples of the divisor from the dividend, counting the amount removed as we go, until there is no longer enough left over to fit a full multiple. For example, 65284÷594 a problem given in Treviso arithmetic (1478)
+The purpose of the Galley method is to remove multiples of the divisor from the dividend, counting the amount removed as we go, until there is no longer enough left over to fit a full multiple. In other words, multiply each digit of the divisor by the quotient digit one at a time and subtract it from the dividend, crossing out digits and replacing them above with the result of the subtraction. 
+
+For example, 65284÷594 a problem given in Treviso arithmetic (1478)
 
 ![  Treviso  arithmetic  (1478) ](https://i.stack.imgur.com/2IqH4.png) ![](https://i.stack.imgur.com/EIVd5.png)
 
@@ -16,14 +18,26 @@ The answer is 109 with a remainder of 538.
 
 Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_ page 311. 9414÷37 
 
-![Screen Shot 2022-10-12 at 12 01 39 PM](https://user-images.githubusercontent.com/114437485/195404249-6431e46d-f5a8-4ca7-ba00-e34131fb0cfc.png) 
+![Screen Shot 2022-10-12 at 12 29 00 PM](https://user-images.githubusercontent.com/114437485/195409241-24004b05-7f93-4a90-b43e-af454458fb49.png)
+1. Write the divisor below the dividend. Then 37 goes into 94 two times, so we can write the 2 on the right side, as shown in the picture. 
+2. Take the 2 and multiply it by the 3 in the #37. Which equals 6 and then take the 9 in the #9413 and subtract it by the 6 which will equal 3, and now we have used the numbers 9 and 3, so we can scratch it off and write the number we just solved for (3) above the #9. Now we will do the same thing, take the 2 multiply it by the 7 in #37 which equals 14. Now the #34 is formed on the diagonal, so 34-14=20 which is our new number we have to write in. We can scratch off 7 from #37, and 3,4 from #34, and we will write the number 2 (from 20) above the scratched 3 and the number 0 (from 20) above the scratched 4. 
 
+![Screen Shot 2022-10-12 at 12 47 17 PM](https://user-images.githubusercontent.com/114437485/195412615-df0fe968-9b51-41ca-860f-8c72892b4c28.png)
 
+3. The resulting division is now 2013. Now we need to write the divisor on the bottom again, so under the crossed  out 37, write a new number 3 under the old 7 and and a new number 7 next to the old 7 to create a diagonal 37. So we start back to step one, 37 goes into 201, five times, so write a #5 on the right side. 5x3=15, 15-20=5, so we can scratch off the 3,2, and 0 and write the new number 5 above the scratched 0. 5x7=35, 51-35=16, so we can scratch off 7,5,1 and write the new number 16, where the 1 will go above the scratched 5 and the 6 above the scratched 1. 
+
+![Screen Shot 2022-10-12 at 1 22 29 PM](https://user-images.githubusercontent.com/114437485/195419055-e6fb5a22-ef9e-4f21-9d7a-5a4a3f4e3736.png)
+
+4. The resulting division in now 163. Write the divisor on the bottom, which is technically being moved one place to the right diagonally. 37 goes into 163 four times, so write a #4 on the right side. 4x3=12, 16-12=4, so scratch off 3,1,6 and write the new number 4 above the scratched 6. Next, 4x7=28, 43-28=15, scratch off 7,4,3 and write 1 above the scratched 4 and 5 above the scratched 3. 
+
+![Screen Shot 2022-10-12 at 1 32 36 PM](https://user-images.githubusercontent.com/114437485/195421000-00f518ce-f16c-4c1e-badb-575db4f851b0.png)
+
+5. We know we can stop here because if we add a new 37 on the bottom, 37 does not go into 15; therefore the quotient is 254 with a remainder of 15. 
    
-
+ 
 The Hindu method of division was similar to galley method except the math was done on sand, and the numbers were erased not scratched off. 
 The Chinese method was more complex as they were using rods 
 
-
+This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used. 
 
 
