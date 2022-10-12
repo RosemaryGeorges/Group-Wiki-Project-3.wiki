@@ -16,7 +16,7 @@ For example, 65284÷594 a problem given in Treviso arithmetic (1478)
 
 The answer is 109 with a remainder of 538.
 
-Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_ page 311. 9414÷37 
+Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_ page 291. 9414÷37 
 
 ![Screen Shot 2022-10-12 at 12 29 00 PM](https://user-images.githubusercontent.com/114437485/195409241-24004b05-7f93-4a90-b43e-af454458fb49.png)
 1. Write the divisor below the dividend. Then 37 goes into 94 two times, so we can write the 2 on the right side, as shown in the picture. 
@@ -39,5 +39,15 @@ The Hindu method of division was similar to galley method except the math was do
 The Chinese method was more complex as they were using rods 
 
 This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used. 
+
+***
+Citations
+
+Blog, P. (1970, January 1). Some notes on Division, and its history. Some Notes on Division, and Its History. Retrieved October 12, 2022, from https://pballew.blogspot.com/2019/11/some-notes-on-division-and-its-history.html?m=1 
+
+Eves, H. W. (1992). 8.12 The Gelosia and Galley Algorithms. In An introduction to the history of Mathematics (pp. 290–291). essay, Saunders College Publishing. 
+
+Lam Lay-Yong. (1966). On the Chinese Origin of the Galley Method of Arithmetical Division. The British Journal for the History of Science, 3(1), 66–69. http://www.jstor.org/stable/4025103
+
 
 
