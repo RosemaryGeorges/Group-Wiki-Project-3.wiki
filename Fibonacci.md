@@ -3,22 +3,31 @@ In the Liber Abaci, an Arabic book, Fibonacci implements a way of dividing with 
  Example:
 749/75 
 * He will next break up the denominator into (3)(5)(5)
+
 749/(3)(5)(5)
-* He will the divide the 749 by 3
+* He will then divide the 749 by 3
+
 749/3 = 249 remainder 2
 * He takes that remainder of 2 and places it in the numerator above the 3.
+
 (2)/(3)(5)(5)
 * Next, he will take the 249 and divide it by the second number in the denominator,5.
+
 249/5 = 49 remainder 4
 * Now he will take that remainder 4 and put it in the numerator above the 5.
+
 (2)(4)/(3)(5)(5)
 * Next, he will take the 49 and divide it by the final number in the denominator, 5.
+
 49/5 = 9 remainder 4
 * Then he will stick that 4 into the numerator above that last 5, as well as put the final 9 as an improper fraction. (Fibonacci reversed his 
   improper fractions putting the whole number after.)
+
 [(2)(4)(4)/(3)(5)(5)]9
 * The fractions will then all be added. The final numerator will be over the entire 75, the second to last is the 75 divided by the 3, then the 
   first numerator is over the final 5.
+
 (2/3)+(4/25)+(4/75) = 74/79
 * The final answer is:
+
 (74/75)9 or 9(74/75)
