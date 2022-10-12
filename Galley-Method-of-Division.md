@@ -14,12 +14,16 @@ The purpose of the Galley method is to remove multiples of the divisor from the 
 
 The answer is 109 with a remainder of 538.
 
+Let us take look at a simpler examples with steps on how to obtain the quotient. This example is from _An Introduction to the History of Mathematics (6th Ed)_. 9414÷37 
+
+![Screen Shot 2022-10-12 at 12 01 39 PM](https://user-images.githubusercontent.com/114437485/195404249-6431e46d-f5a8-4ca7-ba00-e34131fb0cfc.png) 
+
+
+   
+
 The Hindu method of division was similar to galley method except the math was done on sand, and the numbers were erased not scratched off. 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Galley_Method_erase_animated.gif/120px-Galley_Method_erase_animated.gif)  
 The Chinese method was more complex as they were using rods 
 
-***
-# **How it relates to long division now**
 
 
 
