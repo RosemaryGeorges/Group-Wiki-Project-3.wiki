@@ -1,1 +1,1 @@
-.
+Earliest uses of symbols of operation. Maths History. (n.d.). Retrieved October 12, 2022, from https://mathshistory.st-andrews.ac.uk/Miller/mathsym/operation/ 
