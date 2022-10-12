@@ -1,6 +1,6 @@
 # Euclid's division algorithm
 
-On this page we will discuss Euclid's Division Algorithm that would have been used in Ancient Greece.  The Division Algorithm is very similar to that of modern-day long division.  It is a theorem that states for any two positive integers a and b there exist unique integers q and r such that b=aq+r with 0≤r<b 
+On this page we will discuss Euclid's Division Algorithm that would have been used in Ancient Greece.  The Division Algorithm is very similar to that of modern-day long division.  It is a theorem that states for any two positive integers, a and b, there exist unique integers, q and r, such that b=aq+r with 0≤r<b 
 
 First, we will quickly prove this theorem to be true.
 
@@ -26,6 +26,7 @@ We thus have that a > |r − r'| = |q' − q|a ≥ a,
 and this would lead us to an absurd conclusion a > a which proves the uniqueness of q and r. 
 
 ![image](https://user-images.githubusercontent.com/114499584/194379771-3d929d8a-13a6-45c8-a095-cd3bacb0b479.png)
+NCERT solutions for class 10 maths on Real numbers part 2, Euclid’s. (n.d.). Retrieved October 12, 2022, from https://suresolv.com/high-school-math/ncert-solutions-class-10-maths-real-numbers-part-2-euclids-division-algorithm-and
 
 Note: HCF stands for Highest Common Factor
 
@@ -57,6 +58,7 @@ Now, this tells us the $r_{n-1}$ is the greatest common divisor of b. In shortha
 While this seems very complicated when looking at the abstract version, working through a concrete version is much simpler!  
 
 ![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
+Mathematics in Cryptography: Part 1 - Developer Community SASTRA. (2022, January 6). Medium. Retrieved October 12, 2022, from https://medium.com/dsc-sastra-deemed-to-be-university/mathematics-in-cryptography-part-1-3749e5b354c
 
 Sources:
 
