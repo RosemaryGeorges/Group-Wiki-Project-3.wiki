@@ -4,7 +4,7 @@
 ![Galley division ship image](https://user-images.githubusercontent.com/114437485/194682101-5d34f5ef-7398-40a4-a1bf-b3f7c03eae0d.jpeg)
 
 ## The origin 
-Research shows that the method is believed to come from the early Hindu or Chinese origins. The reason math researches do not know exactly where the Galley method came from is because the Hindus method of division was identical to the Chinese method of division and they were both unknowing aware of how similar their process of long division is. Around the 4th century is the predicted time where the method was found in India, and the earliest it was found in China was in the 3rd century in Sunzi suanjing ( a math manual) written by [Sun Zi](https://mathshistory.st-andrews.ac.uk/Biographies/Sun_Zi/). Another version of this method was also said to be from the Arabs where famous mathematician [Al-Khwarizmi](https://www.britannica.com/biography/al-Khwarizmi ) used a version of this method in one of his writing around 825 AD. Eventually this method made its way to Europe where it was the most known way to solve division up until the 1600. 
+Research shows that the method is believed to come from the early Hindu or Chinese origins. The reason math researches do not know exactly where the Galley method came from, is because the Hindus method of division was identical to the Chinese method of division and they were both unknowing aware of how similar their process of long division is. Around the 4th century is the predicted time where the method was found in India, and the earliest it was found in China was in the 3rd century in Sunzi suanjing ( a math manual) written by [Sun Zi](https://mathshistory.st-andrews.ac.uk/Biographies/Sun_Zi/). Another version of this method was also said to be from the Arabs, where famous mathematician [Al-Khwarizmi](https://www.britannica.com/biography/al-Khwarizmi ) used a version of this method in one of his writing around 825 AD. Eventually, this method made its way to Europe where it was the most known way to solve division up until the 1600. 
 
 ***
 ## **How the Method Works**
@@ -41,7 +41,7 @@ The Chinese method was more complex as they were using rods
 This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used. 
 
 ***
-Citations
+**Citations**
 
 Blog, P. (1970, January 1). Some notes on Division, and its history. Some Notes on Division, and Its History. Retrieved October 12, 2022, from https://pballew.blogspot.com/2019/11/some-notes-on-division-and-its-history.html?m=1 
 
