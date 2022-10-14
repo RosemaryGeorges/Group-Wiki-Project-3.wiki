@@ -25,13 +25,20 @@ We thus have that a > |r − r'| = |q' − q|a ≥ a,
 
 and this would lead us to an absurd conclusion a > a which proves the uniqueness of q and r. 
 
+Take a look at this example of using Euclid's division Algorithm to find the highest common factor of two numbers.
 ![image](https://user-images.githubusercontent.com/114499584/194379771-3d929d8a-13a6-45c8-a095-cd3bacb0b479.png)
-NCERT solutions for class 10 maths on Real numbers part 2, Euclid’s. (n.d.). Retrieved October 12, 2022, from https://suresolv.com/high-school-math/ncert-solutions-class-10-maths-real-numbers-part-2-euclids-division-algorithm-and
+NCERT solutions for class 10 maths on Real numbers part 2, Euclid’s. (n.d.). Retrieved October 12, 2022, from https://suresolv.com/high-school-math/ncert-solutions-class-10-maths-real-numbers-part-2-euclids-division-algorithm-an
 
-Note: HCF stands for Highest Common Factor
+In this example, we would find the following equations according to Euclid's Division Algorithm:
+
+867 = 255 * 3 + 102
+
+255 = 102 * 2 + 51
+
+102 = 51 * 2 + 0
 
 # Euclidean Algorithm
-Applying the Euclid's division algorithm iteratively leads to an interesting result: the greatest common divisor (GCD) of a and b.
+Applying the Euclid's division algorithm iteratively, like in the example above, leads to an interesting result: the greatest common divisor (GCD) of a and b.
 
 This result is called the Euclidean Algorithm.  
 
@@ -59,6 +66,8 @@ While this seems very complicated when looking at the abstract version, working 
 
 ![](https://cdn.inchcalculator.com/wp-content/uploads/2018/12/euclids-algorithm.png)
 Mathematics in Cryptography: Part 1 - Developer Community SASTRA. (2022, January 6). Medium. Retrieved October 12, 2022, from https://medium.com/dsc-sastra-deemed-to-be-university/mathematics-in-cryptography-part-1-3749e5b354c
+
+The Euclidean Algorithm is still used today to find the greatest common divisor of two or more numbers.  
 
 Sources:
 
