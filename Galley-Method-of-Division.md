@@ -64,3 +64,4 @@ Lam Lay-Yong. (1966). On the Chinese Origin of the Galley Method of Arithmetical
 
 
 
+
