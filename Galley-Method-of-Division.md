@@ -34,11 +34,23 @@ Let us take look at a simpler examples with steps on how to obtain the quotient.
 
 5. We know we can stop here because if we add a new 37 on the bottom, 37 does not go into 15; therefore the quotient is 254 with a remainder of 15. 
    
+
+***
  
 The Hindu method of division was similar to galley method except the math was done on sand, and the numbers were erased not scratched off. 
-The Chinese method was more complex as they were using rods 
+The Chinese method used rod-numerals, and they would change the counting rods which is similar idea to erasing the number. The Galley and Hindu method both placed the divisor under the dividend starting from the beginning of the dividend, and the quotient on the right side like the examples shown above. 
 
-This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used. 
+However, the Chinese method places the divisor under the dividend depending on if the divisor is greater than or less than the dividend, and the quotient is placed above the dividend. Where to place the quotient depends on what place the divisor is. For example, if the divisor is in the 10th place, then the quotient will be paced in the 10th place above the dividend. This example is from the article [On the Chinese Origin of the Galley Method  ](http://www.jstor.org/stable/4025103)
+
+1. ![Screen Shot 2022-10-16 at 2 55 44 PM](https://user-images.githubusercontent.com/114437485/196055319-44a51677-d38c-4d8b-80e3-f35f71227acd.png)
+
+2. ![Screen Shot 2022-10-16 at 2 28 50 PM](https://user-images.githubusercontent.com/114437485/196054260-1dd44c39-5c91-4905-a1ee-c6bda74f20a7.png)
+
+
+
+
+This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used.
+
 
 ***
 **Citations**
