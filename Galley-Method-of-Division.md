@@ -47,6 +47,7 @@ However, the Chinese method places the divisor under the dividend depending on i
 2. ![Screen Shot 2022-10-16 at 2 28 50 PM](https://user-images.githubusercontent.com/114437485/196054260-1dd44c39-5c91-4905-a1ee-c6bda74f20a7.png)
 
 
+Since 256 is less than 751, the divisor needs to be shifted two places to the left because 256 is not dividable by 751. Also since the divisor is in the 100th place, the quotient will be in the 100th placed. The steps after that are similar to galley method. 
 
 
 This [website ](https://www.ms.uky.edu/~droyster/courses/fall06/PDFs/Galley%20Method.pdf) has a more detailed explanation of the scratch method and the erase method that the Hindus and Chinese used.
