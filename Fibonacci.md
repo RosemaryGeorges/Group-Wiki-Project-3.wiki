@@ -38,6 +38,8 @@ In the Liber Abaci, an Arabic book, Fibonacci implements a way of dividing with 
 (74/75)9 or 9(74/75)
 
 Citation for example:
+
 Ballew, Pat. Some Notes on Division, and Its History, 17 Nov. 2019, https://pballew.blogspot.com/2019/11/some-notes-on-division-and-its-history.html. 
 Citation for website containing the background information and the picture:
+
 “Fibonacci - the Story of Leonardo of Pisa.” Fibonicci, 29 Oct. 2020, https://www.fibonicci.com/fibonacci/. 
